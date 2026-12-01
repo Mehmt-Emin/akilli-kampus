@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Akıllı Kampüs",
+    "slug": "akilli-kampus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "akilli-kampus",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Bildirimine fotoğraf eklemek için galerine erişim izni ver.",
+          "cameraPermission": "Kampüsteki sorunu fotoğraflamak için kamera izni ver."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Bildirim konumunu eklemek için konum izni ver."
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mehmtemin.akillikampus"
+    },
+    "android": {
+      "package": "com.mehmtemin.akillikampus",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
